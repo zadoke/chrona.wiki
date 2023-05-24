@@ -1,4 +1,4 @@
-CPTrainBot Backend Endpoint Documentation
+
 
 Welcome to the endpoint documentation for the CPTrainBot backend project. This project provides a RESTful API for retrieving train schedules and information from Infrastruturas de Portugal.
 
