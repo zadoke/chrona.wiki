@@ -1,5 +1,3 @@
-## Endpoints
-
 ### `GET /train/:trainnumber`
 
 This endpoint returns information about a specific train.
