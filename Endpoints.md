@@ -22,6 +22,8 @@ The response is a JSON object containing the following fields:
     - `stationName` (string): The name of the station at this stop.
     - `trainPassed` (boolean): Whether or not the train has already passed this stop.
 
+--- 
+
 ### `GET /station/search/:query`
 
 This endpoint returns a list of stations that match the search query.
@@ -33,6 +35,8 @@ This endpoint returns a list of stations that match the search query.
 The response is a JSON array of objects representing the stations that match the search query. Each object contains the following fields:
 - `id` (integer): The ID of the station.
 - `name` (string): The name of the station.
+
+--- 
 
 ### `GET /station/:station_number/arrivals` OR `GET /station/:station_number/departures`
 
