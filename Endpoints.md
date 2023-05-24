@@ -53,7 +53,7 @@ The response is a JSON object containing the following fields:
     - `date` (string): The date of arrival in the format "dd-mm-yyyy".
     - `destinationStationId` (integer): The ID of the destination station.
     - `destinationStationName` (string): The name of the destination station.
-    - `info` (string): Additional information about the train.
+    - `info` (string): Additional information about the train, normally delay information.
     - `operator` (string): The operator of the train.
     - `originStationId` (integer): The ID of the origin station.
     - `originStationName` (string): The name of the origin station.
