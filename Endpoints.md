@@ -34,7 +34,7 @@ The response is a JSON array of objects representing the stations that match the
 - `id` (integer): The ID of the station.
 - `name` (string): The name of the station.
 
-**Endpoint**: `GET /station/:station_number/arrivals` OR `GET /station/:station_number/departures`
+### `GET /station/:station_number/arrivals` OR `GET /station/:station_number/departures`
 
 This endpoint returns information about the arrivals or departures of trains at a specific station.
 
