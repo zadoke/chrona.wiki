@@ -50,6 +50,7 @@ The response is a JSON object containing the following fields:
 - `stationId` (integer): The ID of the station.
 - `stationName` (string): The name of the station.
 - `trains` (array): An array of objects representing the trains arriving at the station. Each object contains the following fields:
+    - `carriages` (integer): Number of train carriages (usually 8 or 4).
     - `date` (string): The date of arrival in the format "dd-mm-yyyy".
     - `destinationStationId` (integer): The ID of the destination station.
     - `destinationStationName` (string): The name of the destination station.
