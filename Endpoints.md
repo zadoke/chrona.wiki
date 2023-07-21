@@ -16,7 +16,7 @@ The response is a JSON object containing the following fields:
 - `serviceType` (string): The type of service provided by the train.
 - `status` (string): The status of the train.
 - `stops` (array): An array of objects representing the stops made by the train. Each object contains the following fields:
-    - `delayInfo` (string): Information about any delays at this stop.
+    - `delayInfo` (string): Information about any delays at this stop. If there is a delay, shows updated scheduled time in 24-hour format "hh:mm".
     - `scheduledTime` (string): The scheduled time of arrival at this stop in 24-hour format "hh:mm".
     - `stationId` (integer): The ID of the station at this stop.
     - `stationName` (string): The name of the station at this stop.
