@@ -7,7 +7,7 @@ This endpoint returns information about a specific train.
 
 **Response**:
 The response is a JSON object containing the following fields:
-- `id` (integer): The train number that was requested
+- `id` (integer): The train number that was requested.
 - `arrivalTime` (string): The arrival time of the train in the format "dd-mm-yyyy hh:mm:ss".
 - `departureTime` (string): The departure time of the train in the format "dd-mm-yyyy hh:mm:ss".
 - `destination` (string): The destination of the train.
